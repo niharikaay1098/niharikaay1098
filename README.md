@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Niharika 👋
 
-<!--
-**niharikaay1098/niharikaay1098** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSBS @ RAIT  
+💻 Software Development | Data Analytics | AI & IoT  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Programming: Python, Java, C  
+- Databases: SQL (Strong), Data Querying  
+- Tools & Tech: Arduino, Firebase, Streamlit, Docker  
+- Data Analytics: Data Analysis, Visualization, Basic ML  
+- Machine Learning: CNN, KNN, SVM, NLP Basics  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 📌 Projects
+- AquaMonitor – Smart Aquaponics System (Research work in progress; conference paper under preparation)  
+- MenstruCare – Cloud-Based Inventory Tracker  
+- Coffee Ordering Chatbot (RASA + Docker)  
+- Face Recognition System (CNN + OpenCV)  
+
+## 📊 Experience & Learning
+- Data Analytics (DMA): Data handling, insights, and visualization  
+- Strong foundation in SQL and database management  
+- Experience with real-world problem solving using data-driven approaches  
+
+## 📫 Contact
+Email: niharikay1098@gmail.com
 -->
